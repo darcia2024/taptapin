@@ -3,41 +3,44 @@
 @tailwind utilities;
 
 :root {
-  --background: 0 0% 98%;
-  --foreground: 0 0% 9%;
-  --muted: 0 0% 93%;
-  --muted-foreground: 0 0% 36%;
-  --card: 0 0% 96%;
-  --card-foreground: 0 0% 9%;
-  --border: 0 0% 85%;
-  --primary: 0 0% 11%;
-  --primary-foreground: 0 0% 100%;
-  --accent: 0 0% 11%;
-  --accent-foreground: 0 0% 100%;
-  --success: 0 0% 24%;
-  --warning: 0 0% 38%;
-  --danger: 6 42% 34%;
+  --background: 40 43% 95%;
+  --foreground: 16 39% 16%;
+  --muted: 37 40% 89%;
+  --muted-foreground: 18 19% 39%;
+  --card: 40 84% 98%;
+  --card-foreground: 16 39% 16%;
+  --border: 34 26% 83%;
+  --primary: 0 53% 46%;
+  --primary-foreground: 40 43% 95%;
+  --accent: 0 53% 46%;
+  --accent-foreground: 40 43% 95%;
+  --success: 16 39% 24%;
+  --warning: 40 60% 40%;
+  --danger: 352 100% 30%;
 
-  /* Palet monochrome: hierarki dibangun dari terang-gelap, bukan dari warna. */
-  --md-sys-color-primary: #171717;
-  --md-sys-color-on-primary: #ffffff;
-  --md-sys-color-primary-container: #e6e6e6;
-  --md-sys-color-on-primary-container: #171717;
-  --md-sys-color-secondary-container: #efefef;
-  --md-sys-color-on-secondary-container: #2b2b2b;
-  --md-sys-color-surface: #fafafa;
-  --md-sys-color-surface-container-low: #f6f6f6;
-  --md-sys-color-surface-container: #f1f1f1;
-  --md-sys-color-surface-container-high: #ebebeb;
-  --md-sys-color-surface-container-highest: #e5e5e5;
-  --md-sys-color-on-surface: #171717;
-  --md-sys-color-on-surface-variant: #525252;
-  --md-sys-color-outline: #8f8f8f;
-  --md-sys-color-outline-variant: #d9d9d9;
+  /* Palet "Warung Modern Minang" — sama dengan landing page (taptapinpage):
+     merah bata songket + emas kunyit + krem kertas + coklat earth. */
+  --md-sys-color-primary: #b33736;
+  --md-sys-color-on-primary: #f8f5ee;
+  --md-sys-color-primary-container: #f7e6c3;
+  --md-sys-color-on-primary-container: #552f22;
+  --md-sys-color-secondary-container: #efe7d9;
+  --md-sys-color-on-secondary-container: #552f22;
+  --md-sys-color-surface: #f8f5ee;
+  --md-sys-color-surface-container-low: #f7f3eb;
+  --md-sys-color-surface-container: #efe7d9;
+  --md-sys-color-surface-container-high: #e7dccc;
+  --md-sys-color-surface-container-highest: #dfd6c9;
+  --md-sys-color-on-surface: #3a221a;
+  --md-sys-color-on-surface-variant: #775c50;
+  --md-sys-color-outline: #998075;
+  --md-sys-color-outline-variant: #dfd6c9;
 
-  /* Satu-satunya warna yang tersisa, khusus untuk status error. */
-  --md-sys-color-error-container: #f3e6e4;
-  --md-sys-color-on-error-container: #6d2a24;
+  /* Aksen emas kunyit, dan warna error yang sengaja dijauhkan dari hue
+     merah-songket supaya error tidak pernah kebaca sebagai tombol biasa. */
+  --md-sys-color-gold: #ddb049;
+  --md-sys-color-error-container: #ffdfd0;
+  --md-sys-color-on-error-container: #9b0015;
 
   --md-sys-elevation-1: 0 1px 2px rgb(0 0 0 / 0.06), 0 1px 3px 1px rgb(0 0 0 / 0.04);
   --md-sys-elevation-2: 0 2px 6px 2px rgb(0 0 0 / 0.06), 0 1px 2px rgb(0 0 0 / 0.08);
