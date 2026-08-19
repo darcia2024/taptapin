@@ -1,0 +1,2 @@
+CREATE INDEX `cards_owner_status_idx` ON `cards` (`owner_user_id`,`status`);--> statement-breakpoint
+CREATE INDEX `scan_events_card_event_created_at_idx` ON `scan_events` (`card_id`,`event_type`,`created_at`);
