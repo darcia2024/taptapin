@@ -39,7 +39,7 @@ export type ActivationSummary = {
   address: string;
   placeId: string;
   reviewUrl: string;
-  /** Link milik Go Review yang tertanam pada kartu NFC/QR. */
+  /** Link milik TapTapin yang tertanam pada kartu NFC/QR. */
   redirectUrl: string;
   activatedAt: string;
   /** True kalau kartu tertaut ke akun pemilik, jadi muncul di dashboard pemilik. */
@@ -81,7 +81,7 @@ export const CARD_ID_PLACEHOLDER = "GR-2408-0022";
 export const ACTIVATION_CODE_LENGTH = 6;
 export const MIN_BUSINESS_QUERY_LENGTH = 3;
 
-const DEFAULT_BASE_URL = "https://goreview.id";
+const DEFAULT_BASE_URL = "https://taptapin.vercel.app";
 
 /**
  * Domain yang tercetak pada kartu fisik. Bisa diarahkan ke server lokal saat

@@ -13,8 +13,8 @@ import {
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Pengaturan Kartu | Go Review",
-  description: "Ubah tujuan kartu Go Review tanpa mencetak ulang kartu fisik.",
+  title: "Pengaturan Kartu | TapTapin",
+  description: "Ubah tujuan kartu TapTapin tanpa mencetak ulang kartu fisik.",
 };
 
 type PageProps = {
@@ -88,7 +88,7 @@ export default async function CardSettingsPage({ params }: PageProps) {
           <CreditCard className="size-5" aria-hidden="true" />
         </div>
         <div>
-          <p className="text-sm font-semibold text-[var(--md-sys-color-primary)]">Go Review</p>
+          <p className="text-sm font-semibold text-[var(--md-sys-color-primary)]">TapTapin</p>
           <p className="text-sm text-muted-foreground">Pengaturan kartu</p>
         </div>
       </div>

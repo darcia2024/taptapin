@@ -9,8 +9,8 @@ import { getOwnerSession } from "@/lib/owner-authorization";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Akun Saya | Go Review",
-  description: "Kelola kata sandi akun Go Review.",
+  title: "Akun Saya | TapTapin",
+  description: "Kelola kata sandi akun TapTapin.",
 };
 
 export default async function AccountPage() {
@@ -61,7 +61,7 @@ export default async function AccountPage() {
             Ganti kata sandi
           </h2>
           <p className="mt-1 max-w-xl text-sm text-muted-foreground">
-            Kalau kata sandimu dibuatkan oleh Admin Go Review, sebaiknya diganti sekarang
+            Kalau kata sandimu dibuatkan oleh Admin TapTapin, sebaiknya diganti sekarang
             supaya hanya kamu yang tahu.
           </p>
 

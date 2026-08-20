@@ -32,8 +32,8 @@ export class AdminAuthError extends Error {
 }
 
 export const ADMIN_ERROR_MESSAGES: Record<401 | 403, string> = {
-  401: "Masuk sebagai admin Go Review dulu.",
-  403: "Akun ini bukan admin Go Review.",
+  401: "Masuk sebagai admin TapTapin dulu.",
+  403: "Akun ini bukan admin TapTapin.",
 };
 
 export async function getAdminSession(): Promise<AdminIdentity | null> {

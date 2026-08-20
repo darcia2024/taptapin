@@ -45,7 +45,7 @@ export async function claimCard(
   if (card.status === "nonaktif") {
     return {
       ok: false,
-      message: "Kartu ini dinonaktifkan. Hubungi tim Go Review untuk bantuan.",
+      message: "Kartu ini dinonaktifkan. Hubungi tim TapTapin untuk bantuan.",
     };
   }
 
@@ -63,7 +63,7 @@ export async function claimCard(
     return {
       ok: false,
       message:
-        "Kartu ini sudah terdaftar atas akun lain. Hubungi tim Go Review untuk memindahkannya.",
+        "Kartu ini sudah terdaftar atas akun lain. Hubungi tim TapTapin untuk memindahkannya.",
     };
   }
 

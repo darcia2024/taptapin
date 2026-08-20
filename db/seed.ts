@@ -33,7 +33,7 @@ const seedAdmins: SeedAdmin[] = [
     role: "superadmin",
     password: "050900",
   },
-  { name: "Staff Go Review", email: "staff@goreview.id", role: "staff" },
+  { name: "Staff TapTapin", email: "staff@taptapin.id", role: "staff" },
 ];
 
 const seedOwners: SeedOwner[] = [

@@ -8,8 +8,8 @@ import { getOwnerSession } from "@/lib/owner-authorization";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Masuk | Go Review",
-  description: "Masuk sebagai admin Go Review atau pemilik usaha.",
+  title: "Masuk | TapTapin",
+  description: "Masuk sebagai admin TapTapin atau pemilik usaha.",
 };
 
 type PageProps = {
@@ -43,11 +43,11 @@ export default async function OwnerLoginPage({ searchParams }: PageProps) {
             <QrCode className="size-6" aria-hidden="true" />
           </div>
           <div>
-            <p className="text-sm font-semibold text-[var(--md-sys-color-primary)]">Go Review</p>
-            <h1 className="mt-1 text-2xl font-semibold text-foreground">Masuk ke Go Review</h1>
+            <p className="text-sm font-semibold text-[var(--md-sys-color-primary)]">TapTapin</p>
+            <h1 className="mt-1 text-2xl font-semibold text-foreground">Masuk ke TapTapin</h1>
           </div>
           <p className="max-w-sm text-sm text-muted-foreground">
-            Satu pintu masuk untuk admin Go Review dan pemilik usaha. Tujuan setelah masuk
+            Satu pintu masuk untuk admin TapTapin dan pemilik usaha. Tujuan setelah masuk
             menyesuaikan peran akunmu.
           </p>
         </div>
@@ -57,7 +57,7 @@ export default async function OwnerLoginPage({ searchParams }: PageProps) {
         </div>
 
         <p className="text-center text-sm text-muted-foreground">
-          Belum punya kartu Go Review?{" "}
+          Belum punya kartu TapTapin?{" "}
           <Link
             href="/aktivasi"
             className="font-medium text-[var(--md-sys-color-primary)] underline underline-offset-2"

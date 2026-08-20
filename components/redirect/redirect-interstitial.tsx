@@ -101,7 +101,7 @@ export function RedirectInterstitial({
       </a>
 
       <p className="text-xs text-muted-foreground">
-        Kartu {cardId} · Didukung oleh <span className="font-semibold">Go Review</span>
+        Kartu {cardId} · Didukung oleh <span className="font-semibold">TapTapin</span>
       </p>
     </div>
   );

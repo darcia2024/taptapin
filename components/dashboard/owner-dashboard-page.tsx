@@ -122,7 +122,7 @@ export function OwnerDashboardPage({ owner, dashboard }: OwnerDashboardPageProps
             Tambahkan kartu ke akun
           </h2>
           <p className="mt-1 max-w-2xl text-sm text-muted-foreground">
-            Punya kartu Go Review lain? Masukkan Card ID dan Kode Aktivasi yang tertera pada
+            Punya kartu TapTapin lain? Masukkan Card ID dan Kode Aktivasi yang tertera pada
             kartu untuk memantau tap dan scan-nya di sini.
           </p>
           <div className="mt-5">

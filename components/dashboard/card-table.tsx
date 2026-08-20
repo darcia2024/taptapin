@@ -77,7 +77,7 @@ export function CardTable({ cards }: CardTableProps) {
           <div>
             <h2 className="text-xl font-semibold">Daftar kartu terbaru</h2>
             <p className="mt-1 text-sm text-muted-foreground">
-              Data langsung dari database Go Review.
+              Data langsung dari database TapTapin.
             </p>
           </div>
           <Link href="/kartu-baru" className="md3-button-filled shrink-0">

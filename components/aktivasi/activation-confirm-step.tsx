@@ -146,7 +146,7 @@ export function ActivationConfirmStep({
           Tujuan tap dan scan
         </h3>
         <p className="mt-3 text-xs text-muted-foreground">
-          Kartu fisik menyimpan link Go Review berikut, jadi tujuan bisa diubah kapan saja
+          Kartu fisik menyimpan link TapTapin berikut, jadi tujuan bisa diubah kapan saja
           tanpa mencetak ulang kartu.
         </p>
         <p className="mt-1 break-all text-sm font-medium text-foreground">{redirectUrl}</p>
@@ -192,7 +192,7 @@ export function ActivationConfirmStep({
             <div className="min-w-0">
               <p className="font-medium text-foreground">Belum masuk ke akun pemilik</p>
               <p className="mt-1 text-muted-foreground">
-                Kartu tetap bisa diaktifkan — ini jalur aktivasi oleh Admin Go Review. Tapi
+                Kartu tetap bisa diaktifkan — ini jalur aktivasi oleh Admin TapTapin. Tapi
                 kartu tidak akan muncul di dashboard pemilik mana pun sampai ditautkan.
               </p>
             </div>

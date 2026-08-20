@@ -7,7 +7,7 @@ import { getCardDestination } from "@/lib/card-destination";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Menuju halaman ulasan | Go Review",
+  title: "Menuju halaman ulasan | TapTapin",
   robots: { index: false, follow: false },
 };
 
@@ -41,7 +41,7 @@ export default async function CardRedirectPage({ params, searchParams }: PagePro
           <h1 className="text-xl font-semibold text-foreground">Kartu tidak dikenali</h1>
           <p className="text-sm text-muted-foreground">
             Kode kartu <span className="font-semibold">{cardId.toUpperCase()}</span> tidak
-            terdaftar di sistem Go Review. Coba tap atau pindai ulang kartunya.
+            terdaftar di sistem TapTapin. Coba tap atau pindai ulang kartunya.
           </p>
         </div>
       </Shell>

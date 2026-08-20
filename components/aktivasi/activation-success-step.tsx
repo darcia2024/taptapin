@@ -40,7 +40,7 @@ const nextSteps = [
   {
     icon: LayoutDashboard,
     title: "Pantau dari dashboard",
-    detail: "Jumlah tap dan scan kartu ini langsung tercatat di dashboard Go Review.",
+    detail: "Jumlah tap dan scan kartu ini langsung tercatat di dashboard TapTapin.",
   },
 ];
 

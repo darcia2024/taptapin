@@ -37,7 +37,7 @@ const activationSteps: ActivationStepDefinition[] = [
     description: "Masukkan Card ID dan Kode Aktivasi Unik.",
     icon: KeyRound,
     heading: "Masukkan Card ID & Kode Aktivasi Unik",
-    hint: "Kode unik tertera pada bagian belakang kartu Go Review dan hanya bisa dipakai satu kali.",
+    hint: "Kode unik tertera pada bagian belakang kartu TapTapin dan hanya bisa dipakai satu kali.",
   },
   {
     id: 2,

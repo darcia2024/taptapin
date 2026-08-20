@@ -15,7 +15,7 @@ import type {
 import { MIN_BUSINESS_QUERY_LENGTH } from "@/lib/activation";
 
 const NETWORK_ERROR_MESSAGE =
-  "Tidak bisa menghubungi server Go Review. Periksa koneksi lalu coba lagi.";
+  "Tidak bisa menghubungi server TapTapin. Periksa koneksi lalu coba lagi.";
 
 export async function verifyActivationCode({
   cardId,

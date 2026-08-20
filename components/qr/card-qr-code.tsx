@@ -120,7 +120,7 @@ export function CardQrCode({ cardId, businessName }: CardQrCodeProps) {
         QR code kartu
       </h3>
       <p className="mt-2 text-xs text-muted-foreground">
-        QR ini yang dicetak pada kartu fisik. Isinya link Go Review — bukan link Google —
+        QR ini yang dicetak pada kartu fisik. Isinya link TapTapin — bukan link Google —
         jadi tujuan review bisa diganti kapan saja tanpa mencetak ulang kartu.
       </p>
 

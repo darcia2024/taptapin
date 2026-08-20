@@ -13,8 +13,8 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Go Review Dashboard",
-  description: "Dashboard operasional Go Review untuk kartu NFC dan QR.",
+  title: "TapTapin Dashboard",
+  description: "Dashboard operasional TapTapin untuk kartu NFC dan QR.",
 };
 
 export default function RootLayout({

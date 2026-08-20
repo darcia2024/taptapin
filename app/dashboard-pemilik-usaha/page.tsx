@@ -7,8 +7,8 @@ import { getOwnerSession } from "@/lib/owner-authorization";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Dashboard Pemilik Usaha | Go Review",
-  description: "Statistik tap dan scan kartu Go Review milik usaha kamu.",
+  title: "Dashboard Pemilik Usaha | TapTapin",
+  description: "Statistik tap dan scan kartu TapTapin milik usaha kamu.",
 };
 
 export default async function OwnerDashboardRoute() {

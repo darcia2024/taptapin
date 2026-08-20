@@ -143,7 +143,7 @@ export async function verifyActivationCredentials(
     return {
       ok: false,
       reason: "card-disabled",
-      message: "Kartu ini dinonaktifkan. Hubungi tim Go Review untuk bantuan.",
+      message: "Kartu ini dinonaktifkan. Hubungi tim TapTapin untuk bantuan.",
     };
   }
 
@@ -181,7 +181,7 @@ export async function activateCardForBusiness(
     return {
       ok: false,
       message:
-        "Kartu ini sudah terdaftar atas akun lain. Hubungi tim Go Review untuk memindahkannya.",
+        "Kartu ini sudah terdaftar atas akun lain. Hubungi tim TapTapin untuk memindahkannya.",
     };
   }
 

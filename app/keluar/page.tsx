@@ -5,7 +5,7 @@ import { OwnerLogoutTrigger } from "@/components/auth/owner-logout-trigger";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Keluar | Go Review",
+  title: "Keluar | TapTapin",
   robots: { index: false, follow: false },
 };
 

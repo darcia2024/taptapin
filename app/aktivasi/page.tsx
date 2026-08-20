@@ -5,9 +5,9 @@ import { ActivationFlow } from "@/components/aktivasi/activation-flow";
 import { getOwnerSession } from "@/lib/owner-authorization";
 
 export const metadata: Metadata = {
-  title: "Aktivasi Kartu | Go Review",
+  title: "Aktivasi Kartu | TapTapin",
   description:
-    "Hubungkan kartu Go Review yang masih netral ke bisnis Google Maps dalam empat langkah.",
+    "Hubungkan kartu TapTapin yang masih netral ke bisnis Google Maps dalam empat langkah.",
 };
 
 export const dynamic = "force-dynamic";
@@ -30,7 +30,7 @@ export default async function ActivationPage() {
               </div>
               <div>
                 <p className="text-sm font-semibold text-[var(--md-sys-color-primary)]">
-                  Go Review
+                  TapTapin
                 </p>
                 <p className="text-sm text-muted-foreground">Aktivasi kartu</p>
               </div>
